@@ -1,0 +1,5 @@
+Name: api-7c9f8d
+Events:
+  Warning  Failed     kubelet  Failed to pull image "example/api:dev"
+  Warning  BackOff    kubelet  Back-off pulling image
+  Normal   BackOff    kubelet  ImagePullBackOff
